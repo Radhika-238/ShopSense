@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Environment variables
+.env
+
+# Dataset and database
+data/*.xlsx
+data/*.zip
+data/*.db
+
+# Preliminary evaluation results
+results/metrics.csv
+results/summary.json
